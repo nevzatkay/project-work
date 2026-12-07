@@ -46,23 +46,12 @@ Project ID: 2026-SD-02
 
 ## Initial technical proposal
 
-### Proposed system flow
+**Data flow**
+1. Upload a rulebook. The system stores its version and maps its sections.
+2. Select an edition and ask a question. Search finds rules from that collection.
+3. The AI explains the retrieved rules. The app checks and displays the sources.
 
-```mermaid
-flowchart TB
-    A["Player or maintainer"] --> B["Responsive web app and server API"]
-    B --> C["Versioned rulebook storage"]
-    C --> D["Document processing and section index"]
-    B --> D
-    D --> E["Edition-filtered keyword and semantic search"]
-    E --> F["LLM answer using retrieved excerpts"]
-    F --> G["Citation check and source viewer"]
-```
-
-- Keep the app, storage, processing, search, and AI parts separate.
-- Preserve document versions and source locations.
-- Check citations before showing an answer.
-- Keep credentials on the server and saved work during AI failures.
+**Main components:** responsive web app and server API, versioned document storage, document processing and search, AI integration, citation checking.
 
 **Still to choose:** framework, database, search tools, AI model, and hosting. Compare cost, security, and feasibility before deciding.
 
