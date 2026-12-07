@@ -51,4 +51,7 @@ Compare keyword-only, semantic-only and hybrid retrieval under consistent collec
 ## Constraints and deliverables
 Separate application, persistence and AI integration logic. Keep service credentials server-side. Treat uploaded documents as untrusted data, preserve saved work when AI services fail, and allow users to correct suggestions. Store code, setup instructions, permitted sample data and evaluation scripts in Git, excluding secrets and personal or production data.
 
-Deliver a working application, documented processing/retrieval pipeline, reproducible evaluation and limitations report. This outline describes planned work. The assigned brief is `2026-SD-02.md`; specific tools and providers will be justified during design.
+Deliver a working application, documented processing/retrieval pipeline, reproducible evaluation and limitations report. ### Initial technology decision
+The assigned brief does not require a specific programming language or framework. The initial implementation will use Python with Django, Django templates and Bootstrap, and PostgreSQL. This is a practical single-language starting point for the responsive web interface, document processing, persistent data and server-side AI integration. The application, persistence and AI integration will remain separate modules. The language model and hosting provider remain open until cost, privacy and feasibility are compared.
+
+This outline describes planned work. The assigned brief is `2026-SD-02.md`; the initial stack is a justified project decision and may be revised after a small feasibility prototype.
