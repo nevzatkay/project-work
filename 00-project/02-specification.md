@@ -93,7 +93,9 @@ PDF locators retain physical page index and printed page label when reliably ava
 8. Supply evidence to the LLM, request clarification where needed and generate an answer with source IDs or an unresolved response.
 9. Validate citation membership and locators before display. Invalid references trigger an error or unresolved response, not fabricated references.
 
-The student will implement structure mapping, candidate fusion, applicability filtering and reference resolution. Search libraries and existing models may support these components. Initial fusion may use reciprocal rank fusion; its parameters and any reranking rules will be justified and evaluated before being fixed. No backend, model or hosting provider is assumed to have been selected yet.
+The initial implementation stack is Python with Django for the web application and server-side logic, Django templates with Bootstrap for the responsive interface, and PostgreSQL for persistent data. This choice is not mandated by the assigned brief; it is selected to keep the first version in one main programming language while supporting the required web, document-processing and storage workflows. Application, persistence, document-processing, retrieval and AI integration logic will remain separate modules. The language model and hosting provider remain undecided pending comparison of cost, privacy and feasibility.
+
+The student will implement structure mapping, candidate fusion, applicability filtering and reference resolution. Search libraries and existing models may support these components. Initial fusion may use reciprocal rank fusion; its parameters and any reranking rules will be justified and evaluated before being fixed.
 
 ### Behavioural constraints
 - Documents are untrusted data and cannot override application instructions or invoke tools.
@@ -154,6 +156,6 @@ Score multi-rule and expansion cases separately. Map evidence to source spans to
 | Plausible but unsupported explanations | Ground responses, request missing details, allow abstention and manually assess citation support |
 | Hosted model cost or unavailability | Compare suitable providers/local options during design; expose failures without losing saved work |
 | Excessive scope | Limit initial games; retain required versioning, evidence and evaluation features before optional extensions |
-| Model and retrieval choices | Justify chunking, fusion, reranking, model and hosting in the technical proposal |
+| Model and hosting choices | Compare suitable model and hosting options for cost, privacy and feasibility before final selection |
 
 The assigned requirements in `2026-SD-02.md` are authoritative. This specification describes planned work rather than completed implementation or benchmark results.
