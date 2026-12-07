@@ -46,14 +46,14 @@ Project ID: 2026-SD-02
 
 ## Initial technical proposal
 
-**Data flow**
-1. Upload a rulebook. The system stores its version and maps its sections.
-2. Select an edition and ask a question. Search finds rules from that collection.
-3. The AI explains the retrieved rules. The app checks and displays the sources.
+- **Input:** text-based rulebooks with game, edition, and expansion details.
+- **Processing:** extract sections and keep their original locations.
+- **Search:** find rules only in the selected collection.
+- **Answer:** AI explains the retrieved rules; the app checks and displays citations.
+- **Main parts:** web app, document storage, search module, and AI connection.
+- **Still undecided:** exact framework, database, model, and hosting.
 
-**Main components:** responsive web app and server API, versioned document storage, document processing and search, AI integration, citation checking.
-
-**Still to choose:** framework, database, search tools, AI model, and hosting. Compare cost, security, and feasibility before deciding.
+I will compare the options for cost, security, and feasibility before choosing them.
 
 ---
 
