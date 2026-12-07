@@ -50,10 +50,11 @@ Project ID: 2026-SD-02
 - **Processing:** extract sections and keep their original locations.
 - **Search:** find rules only in the selected collection.
 - **Answer:** AI explains the retrieved rules; the app checks and displays citations.
-- **Main parts:** web app, document storage, search module, and AI connection.
-- **Still undecided:** exact framework, database, model, and hosting.
-
-I will compare the options for cost, security, and feasibility before choosing them.
+- **Language and framework:** Python with Django for the web application and server-side logic.
+- **Interface:** Django templates with Bootstrap for a responsive mobile-friendly layout.
+- **Storage:** PostgreSQL for documents, questions, notes, and source metadata.
+- **Design:** keep document processing, search, persistence, and AI integration as separate parts.
+- **Still to compare:** the language model and hosting option, based on cost, privacy, and feasibility.
 
 ---
 
