@@ -52,7 +52,7 @@ Project ID: 2026-SD-02
 - **Answer:** AI explains the retrieved rules; the app checks and displays citations.
 - **Language and framework:** Python with Django for the web application and server-side logic.
 - **Interface:** Django templates with Bootstrap for a responsive mobile-friendly layout.
-- **Storage:** PostgreSQL for documents, questions, notes, and source metadata.
+- **Storage:** PostgreSQL for questions, notes, and metadata; protected file storage for rulebooks.
 - **Design:** keep document processing, search, persistence, and AI integration as separate parts.
 - **Still to compare:** the language model and hosting option, based on cost, privacy, and feasibility.
 
